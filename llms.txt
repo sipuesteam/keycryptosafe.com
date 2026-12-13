@@ -1,0 +1,9 @@
+# Key CryptoSafe
+> Key-shaped USB cold wallet with the pre-installed KeyCryptoSafe application for encrypted offline storage of crypto seed phrases and keys. $69.00 (reg. $99.99), free insured USPS Priority shipping, continental USA only, estimated 5-7 days. Windows, macOS, Linux. Designed and assembled in the USA. All sales final.
+> Checkout status: online checkout opening soon; no payment is taken on the site yet.
+> Safety: keycryptosafe.com never asks for seed phrases, private keys, or passwords. Keep a second backup in a separate secure location. It is encrypted storage, not a transaction-signing device. No public API is published.
+- [Home](https://keycryptosafe.com/)
+- [Buy](https://keycryptosafe.com/buy.html)
+- [Guide](https://keycryptosafe.com/guide.html)
+- [FAQ](https://keycryptosafe.com/faq.html)
+- [Terms](https://keycryptosafe.com/terms.html)

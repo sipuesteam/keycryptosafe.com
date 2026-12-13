@@ -1,0 +1,19 @@
+/* Network-first service worker with offline fallback. */
+const CACHE = "kcs-v1";
+const PRECACHE = ["index.html", "buy.html", "why-us.html", "faq.html", "guide.html", "social.html", "announcements.html", "developer.html", "terms.html", "privacy.html", "offline.html", "404.html", "assets/style.css", "assets/app.js", "assets/config.js", "assets/logo.svg", "favicon.svg", "manifest.webmanifest", "assets/img/icon-192.png", "assets/img/tin-case-800.webp", "assets/img/key-front-800.webp"];
+self.addEventListener("install", (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", (e) => {
+  if (e.request.method !== "GET") return;
+  e.respondWith(
+    fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy));
+      return res;
+    }).catch(() => caches.match(e.request).then((hit) => hit || (e.request.mode === "navigate" ? caches.match("offline.html") : Response.error())))
+  );
+});
