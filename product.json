@@ -1,0 +1,86 @@
+{
+ "schema": "keycryptosafe/product/v1",
+ "updated": "2026-12-13",
+ "canonical_url": "https://keycryptosafe.com/buy.html",
+ "product": {
+  "name": "Key CryptoSafe USB Cold Wallet",
+  "brand": "Key CryptoSafe",
+  "sku": "keycryptosafe-usb-cold-wallet",
+  "description": "Key-shaped USB drive with the pre-installed KeyCryptoSafe application for encrypted offline storage of crypto seed phrases and keys. Encrypted storage, not a transaction-signing device.",
+  "images": [
+   "https://keycryptosafe.com/assets/img/tin-case-1200.webp",
+   "https://keycryptosafe.com/assets/img/key-front-1200.webp",
+   "https://keycryptosafe.com/assets/img/key-usa-1200.webp",
+   "https://keycryptosafe.com/assets/img/key-angle-1200.webp",
+   "https://keycryptosafe.com/assets/img/key-usb-1200.webp",
+   "https://keycryptosafe.com/assets/img/tin-front-1200.webp"
+  ],
+  "compatibility": [
+   "Windows",
+   "macOS (OS X)",
+   "Linux"
+  ],
+  "stores_keys_for": [
+   "Bitcoin",
+   "Ethereum",
+   "DOGE",
+   "Litecoin",
+   "wide range of cryptocurrencies, wallets and NFTs"
+  ],
+  "origin": "Designed and assembled in the USA",
+  "not_published": [
+   "storage capacity",
+   "encryption algorithm",
+   "USB interface version",
+   "dimensions",
+   "weight",
+   "warranty beyond Terms of Use"
+  ]
+ },
+ "offer": {
+  "price": "69.00",
+  "regular_price": "99.99",
+  "currency": "USD",
+  "availability": "PreOrder",
+  "checkout_status": "opening_soon_no_payment_taken_on_site",
+  "shipping": {
+   "cost": "0.00",
+   "currency": "USD",
+   "region": "Continental USA only",
+   "carrier": "USPS Priority Mail Small Flat Fee",
+   "insured": true,
+   "estimated_delivery_days": "5-7"
+  },
+  "returns": "All sales final \u2014 no refunds or returns (unique encrypted .enc file created on first connection)"
+ },
+ "safety": {
+  "never_asks_for": [
+   "seed phrase",
+   "private keys",
+   "password"
+  ],
+  "second_backup_recommended": true,
+  "host_computer_must_be_trusted": true
+ },
+ "api": {
+  "public_api_published": false,
+  "status_url": "https://keycryptosafe.com/developer.html"
+ },
+ "socials": {
+  "instagram": "https://www.instagram.com/keycryptosafe",
+  "tiktok": "https://www.tiktok.com/@keycryptosafe",
+  "x": "https://twitter.com/keycryptosafe"
+ },
+ "links": {
+  "index": "https://keycryptosafe.com/",
+  "buy": "https://keycryptosafe.com/buy.html",
+  "why-us": "https://keycryptosafe.com/why-us.html",
+  "faq": "https://keycryptosafe.com/faq.html",
+  "guide": "https://keycryptosafe.com/guide.html",
+  "social": "https://keycryptosafe.com/social.html",
+  "announcements": "https://keycryptosafe.com/announcements.html",
+  "developer": "https://keycryptosafe.com/developer.html",
+  "terms": "https://keycryptosafe.com/terms.html",
+  "privacy": "https://keycryptosafe.com/privacy.html"
+ }
+}

@@ -1,28 +1,95 @@
 {
  "name": "Key CryptoSafe",
  "short_name": "CryptoSafe",
+ "id": "https://keycryptosafe.com/",
  "start_url": ".",
  "scope": ".",
  "display": "standalone",
  "background_color": "#070b12",
  "theme_color": "#070b12",
+ "lang": "en-US",
+ "dir": "ltr",
+ "categories": [
+  "finance",
+  "security",
+  "utilities"
+ ],
  "description": "Encrypted offline USB storage for crypto seed phrases and keys.",
  "icons": [
   {
    "src": "assets/img/icon-192.png",
    "sizes": "192x192",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "assets/img/icon-512.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "assets/img/icon-maskable-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/img/screenshot-mobile.jpg",
+   "sizes": "390x1100",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Key CryptoSafe home page on mobile"
+  },
+  {
+   "src": "assets/img/screenshot-desktop.jpg",
+   "sizes": "1280x1000",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Key CryptoSafe home page on desktop"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Buy \u2014 $69",
+   "short_name": "Buy",
+   "url": "buy.html",
+   "description": "Price, shipping and checkout status",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Setup guide",
+   "short_name": "Guide",
+   "url": "guide.html",
+   "description": "Setup and safe-use checklist",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "FAQ",
+   "short_name": "FAQ",
+   "url": "faq.html",
+   "description": "Frequently asked questions",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
   }
  ]
 }

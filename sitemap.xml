@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://keycryptosafe.com/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/buy.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/why-us.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/faq.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/guide.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/social.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/announcements.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/developer.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/terms.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://keycryptosafe.com/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://keycryptosafe.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://keycryptosafe.com/assets/img/tin-case-1200.webp</image:loc><image:caption>Key CryptoSafe metal key-shaped USB drive inside its CryptoSafe tin case</image:caption></image:image><image:image><image:loc>https://keycryptosafe.com/assets/img/key-front-1200.webp</image:loc><image:caption>Key CryptoSafe metal key-shaped USB drive, front view with CryptoSafe engraving</image:caption></image:image><image:image><image:loc>https://keycryptosafe.com/assets/img/key-usa-1200.webp</image:loc><image:caption>Key CryptoSafe key-shaped USB drive engraved Designed in the USA</image:caption></image:image></url>
+<url><loc>https://keycryptosafe.com/buy.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://keycryptosafe.com/assets/img/tin-case-1200.webp</image:loc><image:caption>Key CryptoSafe metal key-shaped USB drive inside its CryptoSafe tin case</image:caption></image:image><image:image><image:loc>https://keycryptosafe.com/assets/img/key-front-1200.webp</image:loc><image:caption>Key CryptoSafe metal key-shaped USB drive, front view with CryptoSafe engraving</image:caption></image:image><image:image><image:loc>https://keycryptosafe.com/assets/img/key-usa-1200.webp</image:loc><image:caption>Key CryptoSafe key-shaped USB drive engraved Designed in the USA</image:caption></image:image></url>
+<url><loc>https://keycryptosafe.com/why-us.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://keycryptosafe.com/faq.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://keycryptosafe.com/guide.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://keycryptosafe.com/social.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://keycryptosafe.com/announcements.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://keycryptosafe.com/developer.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+<url><loc>https://keycryptosafe.com/terms.html</loc><lastmod>2026-12-13</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://keycryptosafe.com/privacy.html</loc><lastmod>2026-12-13</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

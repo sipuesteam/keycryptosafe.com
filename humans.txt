@@ -1,0 +1,12 @@
+/* TEAM */
+Key CryptoSafe — designed and assembled in the USA.
+Site: keycryptosafe.com (static HTML/CSS/JS, no trackers, no external dependencies).
+Socials: @keycryptosafe on Instagram, TikTok and X.
+
+/* THANKS */
+Not your keys, not your crypto. Keep a second backup.
+
+/* SITE */
+Last update: 2026-12-13
+Language: English (en-US)
+Machine-readable facts: /llms.txt, /llms-full.txt, /product.json
