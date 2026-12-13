@@ -112,3 +112,54 @@ details.faq summary::after{position:absolute;right:1.2rem;top:50%;transform:tran
   .brand{font-size:1.05rem}
 }
 @media(max-width:380px){.nav nav a{padding:.5rem .38rem;font-size:.92rem}}
+
+/* v2 reverse-audit fixes + enhancements */
+.breadcrumbs{padding:.9rem 0 0;font-size:.92rem;color:var(--muted)}
+.breadcrumbs ol{display:flex;gap:.5rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.breadcrumbs li+li::before{content:"›";margin-right:.5rem;color:var(--gold)}
+.breadcrumbs a{color:var(--muted)}
+.hero{padding-top:2.2rem}
+.tldr{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);
+  border-left:4px solid var(--teal);border-radius:var(--radius);padding:1.2rem 1.4rem;margin:1.8rem 0}
+.tldr-h{margin:0 0 .6rem;font-size:1.15rem;color:var(--teal);text-transform:uppercase;letter-spacing:.1em}
+.tldr ul{margin:0;padding-left:1.2rem;color:var(--muted);display:grid;gap:.45rem}
+.tldr strong{color:var(--text)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);margin:1rem 0}
+.table-wrap table{margin:0;min-width:560px}
+.table-wrap caption{text-align:left;padding:.8rem}
+.compare th[scope="col"]{color:var(--teal);width:auto}
+.compare td{color:var(--muted)}
+.footer-grid{display:grid;gap:1.6rem;margin-bottom:1.4rem}
+@media(min-width:860px){.footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+.footer-h{color:var(--gold);font-weight:800;margin:0 0 .4rem;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+footer.site nav{display:flex;flex-direction:column;gap:.1rem;margin:0}
+footer.site nav a{min-height:40px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.4rem;margin:1.4rem 0}
+.toc ol{columns:2;column-gap:2rem;margin:.4rem 0;padding-left:1.3rem}
+.toc li{break-inside:avoid;margin:.25rem 0}
+.toc a{color:var(--muted)}
+.legal h2{scroll-margin-top:90px}
+section[id],h2[id]{scroll-margin-top:90px}
+/* mobile nav: single scrollable row, no wrap (fixes Social wrapping at 390px) */
+@media(max-width:719px){
+  .nav{flex-wrap:nowrap;gap:.3rem}
+  .brand{flex:none;margin-right:.2rem}
+  .nav nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:.2rem 0}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{white-space:nowrap;flex:none}
+  .toc ol{columns:1}
+  .hero{padding-top:1.4rem}
+  footer.site{padding-bottom:2rem}
+}
+@media(max-width:380px){.brand{font-size:.98rem}.brand img{width:28px;height:28px}}
+@media print{
+  header.site,.buybar,.cta-row,footer.site .btn{display:none!important}
+  body{background:#fff;color:#111;padding:0}
+  .card,.tldr,.alert,.steps li,details.faq{background:#fff;border-color:#999}
+  .card p,.lede,.small,.legal p,.faq-body,.tldr ul{color:#222}
+  a{color:#0645ad;text-decoration:underline}
+  h1,h2,h3{color:#111}
+  details.faq .faq-body{display:block}
+}
+
+.card-h{font-size:1.2rem;margin:0 0 .5rem}

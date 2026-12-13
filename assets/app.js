@@ -45,6 +45,8 @@
       btn.addEventListener("click", function () {
         main.src = btn.getAttribute("data-full");
         main.srcset = btn.getAttribute("data-srcset") || "";
+        var src = document.querySelector("[data-gallery-source]");
+        if (src) src.srcset = btn.getAttribute("data-srcset") || "";
         main.alt = btn.getAttribute("data-alt") || main.alt;
         document.querySelectorAll("[data-gallery-thumb]").forEach(function (b) {
           b.setAttribute("aria-pressed", b === btn ? "true" : "false");
@@ -61,7 +63,15 @@
     var done = Array.prototype.filter.call(boxes, function (b) { return b.checked; }).length;
     out.textContent = done + " of " + boxes.length + " done";
   }
-  boxes.forEach(function (b) { b.addEventListener("change", updateCount); });
+  try {
+    var saved = JSON.parse(localStorage.getItem("kcs-checklist") || "[]");
+    boxes.forEach(function (b, i) { b.checked = !!saved[i]; });
+  } catch (e) {}
+  boxes.forEach(function (b) { b.addEventListener("change", function () {
+    updateCount();
+    try { localStorage.setItem("kcs-checklist", JSON.stringify(
+      Array.prototype.map.call(boxes, function (x) { return x.checked; }))); } catch (e) {}
+  }); });
   updateCount();
   var copyBtn = document.querySelector("[data-copy-checklist]");
   if (copyBtn) copyBtn.addEventListener("click", function () {
@@ -83,6 +93,8 @@
       else if (navigator.clipboard) {
         navigator.clipboard.writeText(location.href).then(function () {
           btn.textContent = "Link copied";
+          var st = document.querySelector("[data-share-status]");
+          if (st) st.textContent = "Link copied to clipboard.";
           setTimeout(function () { btn.textContent = "Share"; }, 2000);
         });
       }
