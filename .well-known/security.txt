@@ -1,0 +1,6 @@
+# No security mailbox is published yet; use the official social accounts.
+Contact: https://keycryptosafe.com/social.html
+Expires: 2027-12-13T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://keycryptosafe.com/.well-known/security.txt
+Policy: https://keycryptosafe.com/privacy.html
