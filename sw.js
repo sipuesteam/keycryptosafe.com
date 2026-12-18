@@ -1,6 +1,6 @@
-/* Network-first service worker with offline fallback. v2 */
-const CACHE = "kcs-v2";
-const PRECACHE = ["index.html", "buy.html", "why-us.html", "faq.html", "guide.html", "social.html", "announcements.html", "developer.html", "terms.html", "privacy.html", "offline.html", "404.html", "assets/style.css", "assets/app.js", "assets/config.js", "assets/logo.svg", "favicon.svg", "manifest.webmanifest", "llms.txt", "product.json", "assets/img/icon-192.png", "assets/img/tin-case-800.webp", "assets/img/key-front-800.webp"];
+/* Network-first service worker with offline fallback. v3 */
+const CACHE = "kcs-v3";
+const PRECACHE = ["index.html", "buy.html", "why-us.html", "faq.html", "guide.html", "social.html", "announcements.html", "developer.html", "terms.html", "privacy.html", "offline.html", "404.html", "assets/style.css", "assets/app.js", "/assets/chat-widget.js?v=1", "assets/config.js", "assets/logo.svg", "favicon.svg", "manifest.webmanifest", "llms.txt", "product.json", "assets/img/icon-192.png", "assets/img/tin-case-800.webp", "assets/img/key-front-800.webp"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
